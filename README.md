@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="screenshots/01-desktop-home.png" alt="DeskDroid 11 desktop" width="900" />
+<img src="screenshots/desktop.png" alt="DeskDroid 11 desktop" width="900" />
 
 <br/>
 
@@ -79,13 +79,16 @@ Android APK (DeskDroid 11)
 
 ## Screenshots
 
-| Desktop | Start Menu | Office |
+| Desktop | Office | Excel |
 |---|---|---|
-| ![](screenshots/01-desktop-home.png) | ![](screenshots/02-start-menu.png) | ![](screenshots/05-office-word.png) |
+| ![](screenshots/desktop.png) | ![](screenshots/deskdroid-office.png) | ![](screenshots/deskdroid-excel.png) |
 
-| Excel | Settings | Power Menu |
+| OneNote | Store | Games Hub |
 |---|---|---|
-| ![](screenshots/06-office-excel.png) | ![](screenshots/03-settings.png) | ![](screenshots/07-power-menu.png) |
+| ![](screenshots/deskdroid-onenote.png) | ![](screenshots/deskdroid-store.png) | ![](screenshots/games-hub.png) |
+
+| Installer |
+| ![](screenshots/installer-ui.png)
 
 ## Credits
 
