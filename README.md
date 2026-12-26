@@ -6,8 +6,8 @@
 
 **Created & Developed by Bhavesh Rathod**
 
-[![Release](https://img.shields.io/badge/Release-v1.1.6-0078D4?style=for-the-badge&logo=github)](https://github.com/bhaveshrathod890/DeskDroid-11-Releases/releases/tag/v1.1.6)
-[![APK](https://img.shields.io/badge/Download-DeskDroid--11.apk-0f7b0f?style=for-the-badge&logo=android)](https://github.com/bhaveshrathod890/DeskDroid-11-Releases/releases/download/v1.1.6/DeskDroid-11.apk)
+[![Release](https://img.shields.io/badge/Release-v1.1.7-0078D4?style=for-the-badge&logo=github)](https://github.com/bhaveshrathod890/DeskDroid-11-Releases/releases/tag/v1.1.7)
+[![APK](https://img.shields.io/badge/Download-DeskDroid--11.apk-0f7b0f?style=for-the-badge&logo=android)](https://github.com/bhaveshrathod890/DeskDroid-11-Releases/releases/download/v1.1.7/DeskDroid-11.apk)
 [![Engine](https://img.shields.io/badge/Engine-DeskDroidX11_120_FPS-7c3aed?style=for-the-badge)](#-deskdroidx11-engine-v110)
 [![Arch](https://img.shields.io/badge/Arch-arm64--v8a-111111?style=for-the-badge)](#-install)
 
@@ -18,13 +18,13 @@
 <br/>
 
 **DeskDroid 11** is a native Android launcher that boots a full Ubuntu + XFCE Windows 11-style desktop inside the app.  
-v1.1.6 introduces the custom **DeskDroidX11 Engine**: ARM64 NEON framebuffer rendering, **zero-copy AHardwareBuffer / EGL GPU display path with automatic fallback**, **VirGL + Zink + Turnip Vulkan 1.4** GPU acceleration, a laptop-style trackpad, two-way clipboard sync, and low-latency native PulseAudio — all in one APK.
+v1.1.7 introduces the custom **DeskDroidX11 Engine**: ARM64 NEON framebuffer rendering, **zero-copy AHardwareBuffer / EGL GPU display path with automatic fallback**, **VirGL + Zink + Turnip Vulkan 1.4** GPU acceleration, a laptop-style trackpad, two-way clipboard sync, and low-latency native PulseAudio — all in one APK.
 
 </div>
 
 ---
 
-## What's new in v1.1.6 (10/10 Custom Native DeskDroidX11 Engine Edition)
+## What's new in v1.1.7 (10/10 Custom Native DeskDroidX11 Engine Edition)
 
 | Feature | What it does |
 |---|---|
@@ -40,15 +40,15 @@ v1.1.6 introduces the custom **DeskDroidX11 Engine**: ARM64 NEON framebuffer ren
 
 ## Install
 
-1. Download **DeskDroid-11.apk** from the v1.1.6 release:
-   - https://github.com/bhaveshrathod890/DeskDroid-11-Releases/releases/download/v1.1.6/DeskDroid-11.apk
+1. Download **DeskDroid-11.apk** from the v1.1.7 release:
+   - https://github.com/bhaveshrathod890/DeskDroid-11-Releases/releases/download/v1.1.7/DeskDroid-11.apk
 2. Install the APK (arm64-v8a Android device).
 3. Open DeskDroid 11 and let it download the desktop archive parts from the same release (SHA-256 verified, resumable).
 4. The Windows 11-style XFCE desktop boots inside the app with the DeskDroidX11 engine.
 
 > First install downloads the full desktop rootfs (split archive parts). Keep enough free storage (the installer checks before download).
 
-## Release assets (v1.1.6)
+## Release assets (v1.1.7)
 
 | Asset | Purpose |
 |---|---|
@@ -95,7 +95,7 @@ Android APK (DeskDroid 11)
 **DeskDroid 11 is Created & Developed by Bhavesh Rathod.**
 
 - Project / releases: https://github.com/bhaveshrathod890/DeskDroid-11-Releases
-- Release: https://github.com/bhaveshrathod890/DeskDroid-11-Releases/releases/tag/v1.1.6
+- Release: https://github.com/bhaveshrathod890/DeskDroid-11-Releases/releases/tag/v1.1.7
 
 ## Notes
 
